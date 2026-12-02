@@ -1,0 +1,506 @@
+{
+ "policy": "framegraph",
+ "mult": 5.0,
+ "total": 0.311,
+ "games": [
+  {
+   "game": "ar25",
+   "levels": 8,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    32,
+    50,
+    75,
+    37,
+    89,
+    159,
+    233,
+    73
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 160,
+   "seconds": 0.3
+  },
+  {
+   "game": "bp35",
+   "levels": 9,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    21,
+    48,
+    44,
+    38,
+    33,
+    87,
+    86,
+    131,
+    163
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 105,
+   "seconds": 0.5
+  },
+  {
+   "game": "cd82",
+   "levels": 6,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    55,
+    8,
+    41,
+    21,
+    23,
+    23
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 275,
+   "seconds": 0.3
+  },
+  {
+   "game": "cn04",
+   "levels": 6,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    29,
+    54,
+    85,
+    300,
+    208,
+    113
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 145,
+   "seconds": 0.4
+  },
+  {
+   "game": "dc22",
+   "levels": 6,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    59,
+    102,
+    67,
+    98,
+    324,
+    578
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 295,
+   "seconds": 0.7
+  },
+  {
+   "game": "ft09",
+   "levels": 6,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    43,
+    12,
+    23,
+    28,
+    65,
+    37
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 215,
+   "seconds": 0.1
+  },
+  {
+   "game": "g50t",
+   "levels": 7,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    78,
+    175,
+    179,
+    230,
+    96,
+    54,
+    67
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 390,
+   "seconds": 0.1
+  },
+  {
+   "game": "ka59",
+   "levels": 7,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    28,
+    109,
+    51,
+    51,
+    33,
+    132,
+    326
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 140,
+   "seconds": 0.3
+  },
+  {
+   "game": "lf52",
+   "levels": 10,
+   "solved": 1,
+   "level_actions": [
+    45
+   ],
+   "human": [
+    32,
+    81,
+    60,
+    71,
+    205,
+    148,
+    244,
+    109,
+    164,
+    225
+   ],
+   "level_scores": [
+    0.5057
+   ],
+   "score": 0.919,
+   "actions": 450,
+   "seconds": 0.6
+  },
+  {
+   "game": "lp85",
+   "levels": 8,
+   "solved": 1,
+   "level_actions": [
+    7
+   ],
+   "human": [
+    17,
+    38,
+    31,
+    16,
+    41,
+    60,
+    26,
+    159
+   ],
+   "level_scores": [
+    1.0
+   ],
+   "score": 2.778,
+   "actions": 197,
+   "seconds": 0.7
+  },
+  {
+   "game": "ls20",
+   "levels": 7,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    22,
+    123,
+    73,
+    84,
+    96,
+    192,
+    186
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 110,
+   "seconds": 0.1
+  },
+  {
+   "game": "m0r0",
+   "levels": 6,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    30,
+    111,
+    203,
+    26,
+    500,
+    237
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 150,
+   "seconds": 0.4
+  },
+  {
+   "game": "r11l",
+   "levels": 6,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    22,
+    33,
+    51,
+    26,
+    52,
+    49
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 110,
+   "seconds": 0.2
+  },
+  {
+   "game": "re86",
+   "levels": 8,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    26,
+    42,
+    86,
+    108,
+    189,
+    139,
+    424,
+    241
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 130,
+   "seconds": 0.0
+  },
+  {
+   "game": "s5i5",
+   "levels": 8,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    20,
+    89,
+    106,
+    54,
+    162,
+    38,
+    86,
+    83
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 100,
+   "seconds": 0.1
+  },
+  {
+   "game": "sb26",
+   "levels": 8,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    18,
+    28,
+    18,
+    19,
+    31,
+    23,
+    58,
+    18
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 90,
+   "seconds": 0.4
+  },
+  {
+   "game": "sc25",
+   "levels": 6,
+   "solved": 1,
+   "level_actions": [
+    109
+   ],
+   "human": [
+    36,
+    6,
+    32,
+    83,
+    143,
+    50
+   ],
+   "level_scores": [
+    0.1091
+   ],
+   "score": 0.519,
+   "actions": 139,
+   "seconds": 0.4
+  },
+  {
+   "game": "sk48",
+   "levels": 8,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    61,
+    177,
+    101,
+    103,
+    230,
+    181,
+    125,
+    92
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 305,
+   "seconds": 1.0
+  },
+  {
+   "game": "sp80",
+   "levels": 6,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    39,
+    58,
+    25,
+    148,
+    96,
+    152
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 195,
+   "seconds": 0.2
+  },
+  {
+   "game": "su15",
+   "levels": 9,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    22,
+    42,
+    26,
+    115,
+    36,
+    31,
+    8,
+    40,
+    41
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 110,
+   "seconds": 0.1
+  },
+  {
+   "game": "tn36",
+   "levels": 7,
+   "solved": 1,
+   "level_actions": [
+    14
+   ],
+   "human": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+   ],
+   "level_scores": [
+    1.0
+   ],
+   "score": 3.571,
+   "actions": 374,
+   "seconds": 1.1
+  },
+  {
+   "game": "tr87",
+   "levels": 6,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    54,
+    58,
+    40,
+    45,
+    71,
+    146
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 270,
+   "seconds": 0.1
+  },
+  {
+   "game": "tu93",
+   "levels": 9,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    19,
+    16,
+    34,
+    42,
+    123,
+    80,
+    14,
+    23,
+    111
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 95,
+   "seconds": 0.0
+  },
+  {
+   "game": "vc33",
+   "levels": 7,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    7,
+    18,
+    44,
+    61,
+    131,
+    34,
+    152
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 35,
+   "seconds": 0.0
+  },
+  {
+   "game": "wa30",
+   "levels": 9,
+   "solved": 0,
+   "level_actions": [],
+   "human": [
+    71,
+    119,
+    183,
+    98,
+    368,
+    68,
+    79,
+    442,
+    415
+   ],
+   "level_scores": [],
+   "score": 0.0,
+   "actions": 355,
+   "seconds": 0.1
+  }
+ ]
+}
